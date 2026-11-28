@@ -22,9 +22,9 @@ Undergraduate student in **Artificial Intelligence** at **UFJ** (2nd term), focu
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [Gym Companion](https://github.com/rodolfozion1719/Gym-Company) | Workout tracker that records training volume, progression and performance metrics, built without unnecessary external dependencies. | Python, OOP |
-| [Fine Tuning - Lumi4b](https://github.com/rodolfozion1719/lumi4b-fine-tunning-ceiaufg) | Fine Tuning w/ Lumi 4b - CEIA. | Pytorch,AI |
-| [Python](https://github.com/rodolfozion1719/Python_PT-BR) | my Python studies. | Python |
+| [Gym Companion](https://github.com/rodolfozion1719/Gym-Company) | Python CLI workout tracker that computes per-exercise training volume, progression, and session summaries with minimal external dependencies. | Python, OOP |
+| [Fine Tuning - Lumi4b](https://github.com/rodolfozion1719/lumi4b-fine-tunning-ceiaufg) | Fine-tuning experiments and workflow setup on the Lumi 4B model for the CEIA-BR / UFG initiative. | Pytorch,AI |
+| [Python](https://github.com/rodolfozion1719/Python_PT-BR) | Structured Python study repository covering core syntax, object-oriented programming, and practical exercises in Portuguese. | Python |
 
 ---
 
@@ -42,3 +42,13 @@ Undergraduate student in **Artificial Intelligence** at **UFJ** (2nd term), focu
 - **Cyber Bee Lab (UFJ)** — member in experimental research and academic software workflows.
 - **Rede Solidária Inteligente** — institutional coordination and logistics.
 - **IA Talks (UFJ)** — co-organizer of workshops and seminars.
+
+---
+
+### Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rodolfozion1719/rodolfozion1719/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rodolfozion1719/rodolfozion1719/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/rodolfozion1719/rodolfozion1719/output/github-contribution-grid-snake.svg">
+</picture>
