@@ -1,41 +1,45 @@
-<img alt="Rodolfo Zion — B.S. Artificial Intelligence · UFJ" src="assets/banner-ember.png" width="100%">
+![Rodolfo Zion — B.S. Artificial Intelligence · UFJ](banner.png)
 
-I'm an **Artificial Intelligence** undergraduate at UFJ (2nd term), in Goiás, Brazil. I enjoy **algorithmic thinking** and I'm preparing for MLOps and Edge AI.
+**Artificial Intelligence · Python · C**
 
-**Now:** studying pointers and memory management in C, and design patterns in Python.
+Goiás — Brazil
 
-## Tools
+Undergraduate student in **Artificial Intelligence** at **UFJ** (2nd term), focused on **AI ENGINEER** and clean, modular code. Preparing for **NLP** and **Edge AI**.
 
-<table>
-  <tr><td><b>Languages</b></td><td>Python · C</td></tr>
-  <tr><td><b>Data / AI</b></td><td>Pandas · Scikit-Learn · Jupyter</td></tr>
-  <tr><td><b>Tools</b></td><td>Git · GitHub · VS Code</td></tr>
-  <tr><td><b>Spoken languages</b></td><td>Portuguese (native) · English (intermediate to upper-intermediate)</td></tr>
-</table>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-YOUR__LINKEDIN__USER-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_USER)
+[![Email](https://img.shields.io/badge/Email-YOUR__EMAIL-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
-## Selected work
+---
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/rodolfozion1719/REPO_NAME">Gym Companion</a></b><br>
-      Workout tracker with volume, progression and performance metrics, built without unnecessary external dependencies.<br>
-      <code>Python</code> <code>OOP</code>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/rodolfozion1719/REPO_NAME">C project</a></b><br>
-      Data structures and memory management.<br>
-      <code>C</code>
-    </td>
-  </tr>
-</table>
+### What I'm Focused On
 
-## Research and outreach
+- **Algorithms in C** — pointers, memory management and data structures.
+- **Clean Python** — object-oriented design, design patterns and modular code with few external dependencies.
+- **Toward MLOps and Edge AI** — building the foundations first: data processing, Pandas and Scikit-Learn.
 
-- **Cyber Bee Lab (UFJ):** experimental research and academic software workflows.
-- **Rede Solidária Inteligente:** institutional coordination and logistics.
-- **IA Talks (UFJ):** co-organizer of workshops and seminars.
+---
 
-## Find me
+### Featured Projects
 
-[LinkedIn](LINKEDIN_URL) · [Email](mailto:YOUR_EMAIL)
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [Gym Companion](https://github.com/rodolfozion1719/Gym-Company) | Workout tracker that records training volume, progression and performance metrics, built without unnecessary external dependencies. | Python, OOP |
+| [Fine Tuning - Lumi4b](https://github.com/rodolfozion1719/lumi4b-fine-tunning-ceiaufg) | Fine Tuning w/ Lumi 4b - CEIA. | Pytorch,AI |
+| [Python](https://github.com/rodolfozion1719/Python_PT-BR) | my Python studies. | Python |
+
+---
+
+### Core Stack
+
+- **Languages:** Python, C
+- **Data / AI:** Pandas, Scikit-Learn, Jupyter
+- **Tools:** Git, GitHub, VS Code
+- **Spoken languages:** Portuguese (native), English (intermediate to upper-intermediate)
+
+---
+
+### Research & Outreach
+
+- **Cyber Bee Lab (UFJ)** — member in experimental research and academic software workflows.
+- **Rede Solidária Inteligente** — institutional coordination and logistics.
+- **IA Talks (UFJ)** — co-organizer of workshops and seminars.
