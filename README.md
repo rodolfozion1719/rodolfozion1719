@@ -4,10 +4,9 @@
 
 Goiás — Brazil
 
-Undergraduate student in **Artificial Intelligence** at **UFJ** (2nd term), focused on **AI ENGINEER** and clean, modular code. Preparing for **NLP** and **Edge AI**.
+Undergraduate student in **Artificial Intelligence** at **UFJ** (2nd term), focused on **Ai Engineer** and clean, modular code. Preparing for **NLP** and **Edge AI**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-YOUR__LINKEDIN__USER-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_USER)
-[![Email](https://img.shields.io/badge/Email-YOUR__EMAIL-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodolfo%20Zion-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodolfo-zion-ruthes-brito-a3a5123b8/)
 
 ---
 
@@ -15,7 +14,7 @@ Undergraduate student in **Artificial Intelligence** at **UFJ** (2nd term), focu
 
 - **Algorithms in C** — pointers, memory management and data structures.
 - **Clean Python** — object-oriented design, design patterns and modular code with few external dependencies.
-- **Toward MLOps and Edge AI** — building the foundations first: data processing, Pandas and Scikit-Learn.
+- **Toward NLP and Edge AI** — building the foundations first: data processing, Pandas and Scikit-Learn.
 
 ---
 
