@@ -10,15 +10,15 @@ Undergraduate student in **Artificial Intelligence** at **UFJ** (2nd term), focu
 
 ---
 
-### What I'm Focused On
+### Current Focus
 
-- **Algorithms in C** — pointers, memory management and data structures.
-- **Clean Python** — object-oriented design, design patterns and modular code with few external dependencies.
-- **Toward NLP and Edge AI** — building the foundations first: data processing, Pandas and Scikit-Learn.
+- **C:** Memory management, pointer mechanics, and fundamental data structures.
+- **Python:** OOP design, modular architecture, and standard-library-first back-ends.
+- **AI Core:** Data engineering pipelines (Pandas), Scikit-Learn, and foundations for NLP/Edge deployment.
 
 ---
 
-### Featured Projects
+### Projects
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
