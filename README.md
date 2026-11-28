@@ -1,4 +1,4 @@
-![Rodolfo Zion — B.S. Artificial Intelligence · UFJ](banner.png)
+![Rodolfo Zion — B.S. Artificial Intelligence · UFJ](banner-ember.png)
 
 **Artificial Intelligence · Python · C**
 
