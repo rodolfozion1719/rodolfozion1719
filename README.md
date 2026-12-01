@@ -24,7 +24,7 @@ Undergraduate student in **Artificial Intelligence** at **UFJ** (2nd term), focu
 | :--- | :--- | :--- |
 | [Gym Companion](https://github.com/rodolfozion1719/Gym-Company) | Python CLI workout tracker that computes per-exercise training volume, progression, and session summaries with minimal external dependencies. | Python, OOP |
 | [Fine Tuning - Lumi4b](https://github.com/rodolfozion1719/lumi4b-fine-tunning-ceiaufg) | Fine-tuning experiments and workflow setup on the Lumi 4B model for the CEIA-BR / UFG initiative. | Pytorch,AI |
-| [Robo_Agricola-EdgeAI](https://github.com/rodolfozion1719/Robo_Agricola-EdgeAI) | Autonomous agricultural robot simulator featuring hybrid deliberative/reactive navigation (A* + raycasting),ML plant disease classification,GPS/odometry drift correction.| Python, POO |
+| [Robo_Agricola-EdgeAI](https://github.com/rodolfozion1719/Robo_Agricola-EdgeAI) | Autonomous agricultural robot simulator featuring hybrid deliberative/reactive navigation (A* + raycasting),ML plant disease classification,GPS/odometry drift correction.| Python, Scikit-Learn, NumPy, Matplotlib, A* |
 | [Python](https://github.com/rodolfozion1719/Python_PT-BR) | Structured Python study repository covering core syntax, object-oriented programming, and practical exercises in Portuguese. | Python, Skicit - Learn, Pandas, NumPy, Pygame, Beecrowd Ex.|
 
 ---
