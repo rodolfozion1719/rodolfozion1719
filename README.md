@@ -26,7 +26,7 @@ Undergraduate student in **Artificial Intelligence** at **UFJ** (2nd term), focu
 | [Fine Tuning - Lumi4b](https://github.com/rodolfozion1719/lumi4b-fine-tunning-ceiaufg) | Fine-tuning experiments and workflow setup on the Lumi 4B model for the CEIA-BR / UFG initiative. | Pytorch,AI |
 | [Robo_Agricola-EdgeAI](https://github.com/rodolfozion1719/Robo_Agricola-EdgeAI) | Autonomous agricultural robot simulator featuring hybrid deliberative/reactive navigation (A* + raycasting),ML plant disease classification,GPS/odometry drift correction.| Python, Scikit-Learn, NumPy, Matplotlib, A* |
 | [Python](https://github.com/rodolfozion1719/Python_PT-BR) | Structured Python study repository covering core syntax, object-oriented programming, and practical exercises in Portuguese. | Python, Skicit - Learn, Pandas, NumPy, Pygame, Beecrowd Ex.|
-| [ProtocoloZero](https://github.com/rodolfozion1719/ProtocoloZeroPOO) | OOP + Pygame project developed at UFJ | Pygame, OOP |
+| [ProtocoloZero](https://github.com/rodolfozion1719/ProtocoloZeroPOO) | 2D survival game in Python & Pygame featuring 3 levels, enemy factory, and core OOP concepts. | Pygame, OOP |
 
 ---
 
